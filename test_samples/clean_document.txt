@@ -1,0 +1,3 @@
+This is a perfectly normal, clean text document.
+It contains no suspicious patterns or content.
+Used to demonstrate a "clean" scan result in the toolkit.
